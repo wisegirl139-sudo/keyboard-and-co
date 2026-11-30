@@ -1,4 +1,4 @@
-# Journal 📓
+# Journal
 
 > All of this was recorded in about one day, so I'll be writing about it in chunks. Also, this is being written on GitHub and not VS Code, so Grammarly is going to be improving my writing. Blame it if my jokes go over your head.
 
