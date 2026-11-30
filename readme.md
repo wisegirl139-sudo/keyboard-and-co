@@ -28,8 +28,7 @@ the modular keyboard uses a esp32 s3 vroom , and pogo pins i think theyre called
 | MCP73831T-2ACI/OT charger | 1 | $0.76 | $0.76 | https://www.lcsc.com/product-detail/C424093.html |
 | AP2112K-3.3TRG1 regulator | 1 | $0.23 | $0.23 | https://www.digikey.co.uk/en/products/detail/diodes-incorporated/AP2112K-3-3TRG1/4505257 |
 | MCP23017-E/SP I/O expander | 4 | $1.50 | $6.00 | https://www.digikey.co.uk/en/products/detail/microchip-technology/MCP23017-E-SP/894272 |
-| 1N4148WS diode, SOD-323 | 116 | $0.03 | $3.48 | https://www.lcsc.com/product-detail/C917117.html|
-| **TOTAL** | **385** | | **$129.67** |
+| **TOTAL** | **269** | | **$125.19** |
 
 
 
