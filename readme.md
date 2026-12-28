@@ -40,3 +40,9 @@ its meant to be a keycap with hena bc happy diwali everyone!!
 im not the best artist but atleast i have hope ig
 anyways libraries used were ediapipe and three.js for the 3d models made by oliver , u can add and interact with them using ur cursor too!! and download files does spam you but its cool
 anyways that all for now, gonna finish journal then yes adios
+
+its also a website and 
+<img width="913" height="532" alt="image" src="https://github.com/user-attachments/assets/486164af-dd43-4f60-9d81-3dbc215ddada" />
+<img width="902" height="492" alt="image" src="https://github.com/user-attachments/assets/51e85286-acd5-4177-adc2-eb96e4a10285" />
+<img width="480" height="305" alt="image" src="https://github.com/user-attachments/assets/5160d9fc-68c0-47a4-91c4-5d64f0adbde7" />
+
